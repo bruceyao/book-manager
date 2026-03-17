@@ -1,0 +1,5 @@
+{
+  "appId": "com.bookmanager.app",
+  "appName": "book-manager",
+  "webDir": "dist"
+}
